@@ -1,6 +1,6 @@
 /* =========================================
    Component Styles
-   Figma: Design-System / Node 47-1464
+   Figma: Design-System / Node 47-1464, 47-1353
    ========================================= */
 
 /* =========================
@@ -791,3 +791,222 @@
 .status-offline { background-color: var(--color-neutral-400); }
 .status-busy    { background-color: var(--color-error-500); }
 .status-away    { background-color: var(--color-warning-500); }
+
+/* =========================
+   TABS
+   Figma: Design-System / Node 47-1353
+   ========================= */
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Line tabs list --- */
+.tabs-list-line {
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 1.5px solid var(--color-border-default);
+  gap: 0;
+}
+
+.tab-item-line {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  padding-bottom: calc(var(--space-2) + 2px); /* offset for active border */
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1.5px; /* overlap the list border */
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.tab-item-line:hover:not(:disabled) {
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-tertiary);
+}
+
+.tab-item-line.tab-item-active {
+  color: var(--color-primary-600);
+  border-bottom-color: var(--color-primary-600);
+  font-weight: var(--font-weight-semibold);
+}
+
+.tab-item-line:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: -2px;
+}
+
+/* --- Filled tabs list --- */
+.tabs-list-filled {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  background-color: var(--color-bg-tertiary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-1);
+}
+
+.tab-item-filled {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px var(--space-3);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  background: none;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.tab-item-filled:hover:not(:disabled) {
+  color: var(--color-text-primary);
+}
+
+.tab-item-filled.tab-item-filled-active {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  box-shadow: var(--shadow-sm);
+}
+
+.tab-item-filled:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 1px;
+}
+
+/* --- Boxed tabs list --- */
+.tabs-list-boxed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  border: 1.5px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg-secondary);
+}
+
+.tab-item-boxed {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 8px var(--space-4);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  background: none;
+  border: none;
+  border-right: 1.5px solid var(--color-border-default);
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.tab-item-boxed:last-child {
+  border-right: none;
+}
+
+.tab-item-boxed:hover:not(:disabled) {
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+}
+
+.tab-item-boxed.tab-item-boxed-active {
+  background-color: var(--color-bg-primary);
+  color: var(--color-primary-600);
+  font-weight: var(--font-weight-semibold);
+  box-shadow: inset 0 -2px 0 var(--color-primary-600);
+}
+
+.tab-item-boxed:focus-visible {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: -2px;
+}
+
+/* --- Disabled state (all variants) --- */
+.tab-item-disabled,
+.tab-item-line:disabled,
+.tab-item-filled:disabled,
+.tab-item-boxed:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* --- Sizes --- */
+.tabs-sm .tab-item-line {
+  font-size: var(--font-size-xs);
+  padding: var(--space-1) var(--space-3);
+  padding-bottom: calc(var(--space-1) + 2px);
+}
+
+.tabs-lg .tab-item-line {
+  font-size: var(--font-size-md);
+  padding: var(--space-3) var(--space-5);
+  padding-bottom: calc(var(--space-3) + 2px);
+}
+
+/* --- Tab badge / count --- */
+.tab-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  font-size: 10px;
+  font-weight: var(--font-weight-semibold);
+  line-height: 1;
+  background-color: var(--color-primary-600);
+  color: #ffffff;
+  border-radius: var(--radius-full);
+}
+
+.tab-item-line:not(.tab-item-active) .tab-badge {
+  background-color: var(--color-neutral-200);
+  color: var(--color-neutral-600);
+}
+
+/* --- Tab panels --- */
+.tabs-panels {
+  padding: var(--space-4) 0;
+}
+
+.tabs-panels-boxed {
+  padding: var(--space-4);
+  border: 1.5px solid var(--color-border-default);
+  border-top: none;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background-color: var(--color-bg-primary);
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.tab-panel-active {
+  display: block;
+}

@@ -34,6 +34,7 @@
       <a href="#cards" class="sidebar-nav-item">Cards</a>
       <a href="#alerts" class="sidebar-nav-item">Alerts</a>
       <a href="#avatars" class="sidebar-nav-item">Avatars</a>
+      <a href="#tabs" class="sidebar-nav-item">Tabs</a>
     </nav>
   </aside>
 
@@ -775,6 +776,151 @@
         </div>
       </div>
     </section>
+    <!-- Tabs Section -->
+    <section id="tabs" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Tabs</h2>
+        <p class="section-desc">Tab navigation for switching between related views</p>
+      </div>
+
+      <!-- Line Tabs -->
+      <div class="component-group">
+        <h3 class="component-group-title">Line (Default)</h3>
+        <div class="tabs" data-tabs>
+          <div class="tabs-list tabs-list-line" role="tablist">
+            <button class="tab-item tab-item-line tab-item-active" role="tab" data-tab="overview">Overview</button>
+            <button class="tab-item tab-item-line" role="tab" data-tab="analytics">Analytics</button>
+            <button class="tab-item tab-item-line" role="tab" data-tab="reports">Reports</button>
+            <button class="tab-item tab-item-line tab-item-disabled" role="tab" disabled>Settings</button>
+          </div>
+          <div class="tabs-panels">
+            <div class="tab-panel tab-panel-active" data-panel="overview">
+              <p class="text-body-sm text-secondary">Overview content: A summary of your account activity, recent changes, and key metrics at a glance.</p>
+            </div>
+            <div class="tab-panel" data-panel="analytics">
+              <p class="text-body-sm text-secondary">Analytics content: Detailed analytics data including page views, conversions, and user behavior trends.</p>
+            </div>
+            <div class="tab-panel" data-panel="reports">
+              <p class="text-body-sm text-secondary">Reports content: Download and schedule automated reports for your team and stakeholders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filled Tabs -->
+      <div class="component-group">
+        <h3 class="component-group-title">Filled</h3>
+        <div class="tabs" data-tabs>
+          <div class="tabs-list tabs-list-filled" role="tablist">
+            <button class="tab-item tab-item-filled tab-item-filled-active" role="tab" data-tab="all">All</button>
+            <button class="tab-item tab-item-filled" role="tab" data-tab="active">Active</button>
+            <button class="tab-item tab-item-filled" role="tab" data-tab="draft">Draft</button>
+            <button class="tab-item tab-item-filled" role="tab" data-tab="archived">Archived</button>
+          </div>
+          <div class="tabs-panels">
+            <div class="tab-panel tab-panel-active" data-panel="all">
+              <p class="text-body-sm text-secondary">Showing all 128 items across every status.</p>
+            </div>
+            <div class="tab-panel" data-panel="active">
+              <p class="text-body-sm text-secondary">Showing 84 active items currently in production.</p>
+            </div>
+            <div class="tab-panel" data-panel="draft">
+              <p class="text-body-sm text-secondary">Showing 32 draft items awaiting review.</p>
+            </div>
+            <div class="tab-panel" data-panel="archived">
+              <p class="text-body-sm text-secondary">Showing 12 archived items no longer in use.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs with Icons -->
+      <div class="component-group">
+        <h3 class="component-group-title">With Icons</h3>
+        <div class="tabs" data-tabs>
+          <div class="tabs-list tabs-list-line" role="tablist">
+            <button class="tab-item tab-item-line tab-item-active" role="tab" data-tab="home">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2 6.5L8 2L14 6.5V14H10V10H6V14H2V6.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              Home
+            </button>
+            <button class="tab-item tab-item-line" role="tab" data-tab="profile">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M2 13.5C2 11.015 4.686 9 8 9C11.314 9 14 11.015 14 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Profile
+            </button>
+            <button class="tab-item tab-item-line" role="tab" data-tab="notifications">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 2C5.239 2 3 4.239 3 7V11H13V7C13 4.239 10.761 2 8 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M3 11H13L13.5 12.5H2.5L3 11Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M6.5 13C6.5 13.828 7.172 14.5 8 14.5C8.828 14.5 9.5 13.828 9.5 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Notifications
+              <span class="tab-badge">3</span>
+            </button>
+          </div>
+          <div class="tabs-panels">
+            <div class="tab-panel tab-panel-active" data-panel="home">
+              <p class="text-body-sm text-secondary">Home dashboard with an overview of your recent activity and quick actions.</p>
+            </div>
+            <div class="tab-panel" data-panel="profile">
+              <p class="text-body-sm text-secondary">Manage your profile, personal details, and account preferences.</p>
+            </div>
+            <div class="tab-panel" data-panel="notifications">
+              <p class="text-body-sm text-secondary">You have 3 unread notifications. Review and manage your notification preferences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Sizes -->
+      <div class="component-group">
+        <h3 class="component-group-title">Sizes</h3>
+        <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+          <div>
+            <p class="text-body-sm text-secondary" style="margin-bottom: var(--space-2)">Small</p>
+            <div class="tabs-list tabs-list-line tabs-sm" role="tablist">
+              <button class="tab-item tab-item-line tab-item-active" role="tab">Tab One</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Two</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Three</button>
+            </div>
+          </div>
+          <div>
+            <p class="text-body-sm text-secondary" style="margin-bottom: var(--space-2)">Medium (default)</p>
+            <div class="tabs-list tabs-list-line" role="tablist">
+              <button class="tab-item tab-item-line tab-item-active" role="tab">Tab One</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Two</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Three</button>
+            </div>
+          </div>
+          <div>
+            <p class="text-body-sm text-secondary" style="margin-bottom: var(--space-2)">Large</p>
+            <div class="tabs-list tabs-list-line tabs-lg" role="tablist">
+              <button class="tab-item tab-item-line tab-item-active" role="tab">Tab One</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Two</button>
+              <button class="tab-item tab-item-line" role="tab">Tab Three</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boxed / Card Tabs -->
+      <div class="component-group">
+        <h3 class="component-group-title">Boxed</h3>
+        <div class="tabs" data-tabs>
+          <div class="tabs-list tabs-list-boxed" role="tablist">
+            <button class="tab-item tab-item-boxed tab-item-boxed-active" role="tab" data-tab="design">Design</button>
+            <button class="tab-item tab-item-boxed" role="tab" data-tab="prototype">Prototype</button>
+            <button class="tab-item tab-item-boxed" role="tab" data-tab="inspect">Inspect</button>
+          </div>
+          <div class="tabs-panels tabs-panels-boxed">
+            <div class="tab-panel tab-panel-active" data-panel="design">
+              <p class="text-body-sm text-secondary">Design mode: Edit layers, components, and apply design tokens to your interface.</p>
+            </div>
+            <div class="tab-panel" data-panel="prototype">
+              <p class="text-body-sm text-secondary">Prototype mode: Create interactions and flows to simulate your design experience.</p>
+            </div>
+            <div class="tab-panel" data-panel="inspect">
+              <p class="text-body-sm text-secondary">Inspect mode: View code specs, copy CSS values, and export assets for development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -788,6 +934,37 @@
         }
         document.querySelectorAll('.sidebar-nav-item').forEach(l => l.classList.remove('active'));
         link.classList.add('active');
+      });
+    });
+
+    // Tabs interactivity
+    document.querySelectorAll('[data-tabs]').forEach(tabsContainer => {
+      const tabItems = tabsContainer.querySelectorAll('[role="tab"][data-tab]');
+      const panels   = tabsContainer.querySelectorAll('[data-panel]');
+
+      tabItems.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.tab;
+
+          // Deactivate all tabs in this group
+          tabItems.forEach(t => {
+            t.classList.remove(
+              'tab-item-active',
+              'tab-item-filled-active',
+              'tab-item-boxed-active'
+            );
+          });
+
+          // Activate clicked tab
+          tab.classList.add('tab-item-active');
+          if (tab.classList.contains('tab-item-filled'))
+            tab.classList.add('tab-item-filled-active');
+          if (tab.classList.contains('tab-item-boxed'))
+            tab.classList.add('tab-item-boxed-active');
+
+          // Switch panels
+          panels.forEach(p => p.classList.toggle('tab-panel-active', p.dataset.panel === target));
+        });
       });
     });
 
