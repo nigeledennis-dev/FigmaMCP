@@ -1,0 +1,140 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* ============================================
+   LABEL
+============================================ */
+
+.label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-tight);
+}
+
+/* ============================================
+   INPUT WRAPPER
+============================================ */
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  background-color: var(--color-neutral-0);
+  border: 1px solid var(--color-neutral-300);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.inputWrapper.errored {
+  border-color: var(--color-error-500);
+}
+
+.inputWrapper.errored:focus-within {
+  border-color: var(--color-error-500);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+}
+
+.inputWrapper.disabled {
+  background-color: var(--color-neutral-50);
+  border-color: var(--color-neutral-200);
+  cursor: not-allowed;
+}
+
+/* ============================================
+   SIZES
+============================================ */
+
+.sm {
+  height: 32px;
+  padding: 0 var(--spacing-3);
+  border-radius: var(--radius-md);
+}
+
+.md {
+  height: 40px;
+  padding: 0 var(--spacing-3);
+  border-radius: var(--radius-lg);
+}
+
+.lg {
+  height: 48px;
+  padding: 0 var(--spacing-4);
+  border-radius: var(--radius-lg);
+}
+
+/* ============================================
+   INPUT ELEMENT
+============================================ */
+
+.input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: none;
+  outline: none;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-normal);
+}
+
+.sm .input {
+  font-size: var(--font-size-xs);
+}
+
+.lg .input {
+  font-size: var(--font-size-md);
+}
+
+.input::placeholder {
+  color: var(--color-text-tertiary);
+}
+
+.input:disabled {
+  cursor: not-allowed;
+  color: var(--color-text-disabled);
+}
+
+/* ============================================
+   ICONS
+============================================ */
+
+.iconLeft,
+.iconRight {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-neutral-400);
+  flex-shrink: 0;
+}
+
+/* ============================================
+   HELPER & ERROR TEXT
+============================================ */
+
+.helperText {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+}
+
+.errorText {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--font-size-xs);
+  color: var(--color-error-600);
+  line-height: var(--line-height-normal);
+}

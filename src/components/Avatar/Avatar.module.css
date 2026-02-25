@@ -1,0 +1,130 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--color-neutral-200);
+  color: var(--color-neutral-600);
+  user-select: none;
+}
+
+/* ============================================
+   SHAPES
+============================================ */
+
+.circle { border-radius: var(--radius-full); }
+.square { border-radius: var(--radius-lg); }
+
+/* ============================================
+   SIZES
+============================================ */
+
+.xs {
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+  font-weight: var(--font-weight-semibold);
+}
+
+.sm {
+  width: 32px;
+  height: 32px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.md {
+  width: 40px;
+  height: 40px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.lg {
+  width: 48px;
+  height: 48px;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.xl {
+  width: 64px;
+  height: 64px;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ============================================
+   IMAGE
+============================================ */
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   INITIALS
+============================================ */
+
+.initials {
+  line-height: 1;
+}
+
+/* ============================================
+   COLORS
+============================================ */
+
+.avatarBlue { background-color: var(--color-primary-100); color: var(--color-primary-700); }
+.avatarPurple { background-color: var(--color-secondary-100); color: var(--color-secondary-700); }
+.avatarGreen { background-color: var(--color-success-100); color: var(--color-success-700); }
+.avatarOrange { background-color: var(--color-warning-100); color: var(--color-warning-700); }
+.avatarRed { background-color: var(--color-error-100); color: var(--color-error-700); }
+.avatarTeal {
+  background-color: #CCFBF1;
+  color: #0F766E;
+}
+
+/* ============================================
+   STATUS DOT
+============================================ */
+
+.statusDot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 25%;
+  height: 25%;
+  min-width: 8px;
+  min-height: 8px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-neutral-0);
+}
+
+.online { background-color: var(--color-success-500); }
+.offline { background-color: var(--color-neutral-300); }
+
+/* ============================================
+   GROUP
+============================================ */
+
+.group {
+  display: flex;
+  align-items: center;
+}
+
+.group > * + * {
+  margin-left: -8px;
+}
+
+.group .avatar {
+  border: 2px solid var(--color-neutral-0);
+}
+
+.overflow {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-600);
+}

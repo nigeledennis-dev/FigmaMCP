@@ -1,0 +1,245 @@
+/* ============================================
+   APP LAYOUT
+============================================ */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg-secondary);
+}
+
+/* ============================================
+   HEADER
+============================================ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-neutral-0);
+  border-bottom: 1px solid var(--color-neutral-200);
+  backdrop-filter: blur(8px);
+}
+
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-4) var(--spacing-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerLogo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+/* ============================================
+   MAIN
+============================================ */
+
+.main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-12) var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  max-width: 640px;
+}
+
+/* ============================================
+   SECTION
+============================================ */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.sectionContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+/* ============================================
+   ROW
+============================================ */
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+}
+
+.rowLabel {
+  width: 120px;
+  min-width: 120px;
+  padding-top: 10px;
+  font-family: var(--font-family-mono);
+}
+
+.rowContent {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+/* ============================================
+   COLORS
+============================================ */
+
+.colorGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.colorPalette {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+.colorName {
+  width: 80px;
+  min-width: 80px;
+}
+
+.colorSwatches {
+  display: flex;
+  gap: var(--spacing-1);
+}
+
+.colorSwatch {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* ============================================
+   TYPOGRAPHY
+============================================ */
+
+.typeScale {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.typeRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-6);
+  padding: var(--spacing-2) 0;
+  border-bottom: 1px solid var(--color-neutral-100);
+}
+
+.typeLabel {
+  width: 100px;
+  min-width: 100px;
+  font-family: var(--font-family-mono);
+}
+
+/* ============================================
+   CARD GRID
+============================================ */
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-6);
+}
+
+@media (max-width: 768px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   SPACING
+============================================ */
+
+.spacingGrid {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-6);
+  flex-wrap: wrap;
+  padding: var(--spacing-4) 0;
+}
+
+.spacingItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-2);
+}
+
+.spacingBox {
+  height: 32px;
+  background-color: var(--color-primary-200);
+  border: 1px solid var(--color-primary-300);
+  border-radius: var(--radius-sm);
+  min-width: 4px;
+}
+
+/* ============================================
+   BORDER RADIUS
+============================================ */
+
+.radiusGrid {
+  display: flex;
+  gap: var(--spacing-6);
+  flex-wrap: wrap;
+  padding: var(--spacing-4) 0;
+}
+
+.radiusItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.radiusBox {
+  width: 64px;
+  height: 64px;
+  background-color: var(--color-primary-100);
+  border: 2px solid var(--color-primary-300);
+}
+
+/* ============================================
+   FOOTER
+============================================ */
+
+.footer {
+  border-top: 1px solid var(--color-neutral-200);
+  padding: var(--spacing-6);
+  text-align: center;
+  background-color: var(--color-neutral-0);
+}

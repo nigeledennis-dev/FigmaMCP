@@ -1,0 +1,152 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-family: var(--font-family-sans);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-normal);
+  white-space: nowrap;
+  border-radius: var(--radius-full);
+}
+
+/* ============================================
+   SIZES
+============================================ */
+
+.sm {
+  padding: 0px var(--spacing-2);
+  font-size: var(--font-size-xs);
+  height: 20px;
+}
+
+.md {
+  padding: 2px var(--spacing-2);
+  font-size: var(--font-size-xs);
+  height: 22px;
+}
+
+.lg {
+  padding: var(--spacing-1) var(--spacing-3);
+  font-size: var(--font-size-sm);
+  height: 28px;
+}
+
+/* ============================================
+   DOT
+============================================ */
+
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   SUBTLE VARIANT
+============================================ */
+
+.subtle.primary {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-700);
+}
+
+.subtle.secondary {
+  background-color: var(--color-secondary-50);
+  color: var(--color-secondary-700);
+}
+
+.subtle.success {
+  background-color: var(--color-success-50);
+  color: var(--color-success-700);
+}
+
+.subtle.warning {
+  background-color: var(--color-warning-50);
+  color: var(--color-warning-700);
+}
+
+.subtle.error {
+  background-color: var(--color-error-50);
+  color: var(--color-error-700);
+}
+
+.subtle.neutral {
+  background-color: var(--color-neutral-100);
+  color: var(--color-neutral-600);
+}
+
+/* ============================================
+   SOLID VARIANT
+============================================ */
+
+.solid.primary {
+  background-color: var(--color-primary-600);
+  color: var(--color-neutral-0);
+}
+
+.solid.secondary {
+  background-color: var(--color-secondary-600);
+  color: var(--color-neutral-0);
+}
+
+.solid.success {
+  background-color: var(--color-success-600);
+  color: var(--color-neutral-0);
+}
+
+.solid.warning {
+  background-color: var(--color-warning-600);
+  color: var(--color-neutral-0);
+}
+
+.solid.error {
+  background-color: var(--color-error-600);
+  color: var(--color-neutral-0);
+}
+
+.solid.neutral {
+  background-color: var(--color-neutral-600);
+  color: var(--color-neutral-0);
+}
+
+/* ============================================
+   OUTLINE VARIANT
+============================================ */
+
+.outline {
+  background-color: transparent;
+  border: 1px solid currentColor;
+}
+
+.outline.primary {
+  color: var(--color-primary-600);
+  border-color: var(--color-primary-300);
+}
+
+.outline.secondary {
+  color: var(--color-secondary-600);
+  border-color: var(--color-secondary-300);
+}
+
+.outline.success {
+  color: var(--color-success-600);
+  border-color: var(--color-success-500);
+}
+
+.outline.warning {
+  color: var(--color-warning-600);
+  border-color: var(--color-warning-500);
+}
+
+.outline.error {
+  color: var(--color-error-600);
+  border-color: var(--color-error-300);
+}
+
+.outline.neutral {
+  color: var(--color-neutral-600);
+  border-color: var(--color-neutral-300);
+}

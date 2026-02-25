@@ -1,0 +1,127 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ============================================
+   TOGGLE
+============================================ */
+
+.toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* ============================================
+   SIZES
+============================================ */
+
+.sm .track {
+  width: 32px;
+  height: 18px;
+}
+
+.sm .thumb {
+  width: 14px;
+  height: 14px;
+}
+
+.sm .input:checked ~ .track .thumb {
+  transform: translateX(14px);
+}
+
+.md .track {
+  width: 44px;
+  height: 24px;
+}
+
+.md .thumb {
+  width: 20px;
+  height: 20px;
+}
+
+.md .input:checked ~ .track .thumb {
+  transform: translateX(20px);
+}
+
+/* ============================================
+   TRACK
+============================================ */
+
+.track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-radius: var(--radius-full);
+  background-color: var(--color-neutral-300);
+  padding: 2px;
+  transition: background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.input:checked ~ .track {
+  background-color: var(--color-primary-600);
+}
+
+.input:focus-visible ~ .track {
+  box-shadow: 0 0 0 2px var(--color-neutral-0), 0 0 0 4px var(--color-primary-500);
+}
+
+.input:hover:not(:disabled) ~ .track {
+  background-color: var(--color-neutral-400);
+}
+
+.input:checked:hover:not(:disabled) ~ .track {
+  background-color: var(--color-primary-700);
+}
+
+/* ============================================
+   THUMB
+============================================ */
+
+.thumb {
+  border-radius: var(--radius-full);
+  background-color: var(--color-neutral-0);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+  flex-shrink: 0;
+}
+
+/* ============================================
+   LABEL & HELPER
+============================================ */
+
+.label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.helperText {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  padding-left: 52px;
+}
