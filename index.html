@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/global.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <rect width="28" height="28" rx="8" fill="var(--color-primary-600)"/>
+        <path d="M8 14L12 18L20 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="sidebar-logo-text">Design System</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="sidebar-section-label">Foundations</div>
+      <a href="#colors" class="sidebar-nav-item active">Colors</a>
+      <a href="#typography" class="sidebar-nav-item">Typography</a>
+      <a href="#spacing" class="sidebar-nav-item">Spacing</a>
+      <a href="#icons" class="sidebar-nav-item">Icons</a>
+      <div class="sidebar-section-label">Components</div>
+      <a href="#buttons" class="sidebar-nav-item">Buttons</a>
+      <a href="#inputs" class="sidebar-nav-item">Inputs</a>
+      <a href="#badges" class="sidebar-nav-item">Badges</a>
+      <a href="#cards" class="sidebar-nav-item">Cards</a>
+      <a href="#alerts" class="sidebar-nav-item">Alerts</a>
+      <a href="#avatars" class="sidebar-nav-item">Avatars</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="page-header">
+      <div>
+        <h1 class="page-title">Design System</h1>
+        <p class="page-subtitle">A comprehensive collection of reusable components and design tokens</p>
+      </div>
+      <div class="header-actions">
+        <span class="badge badge-success">v2.4.0</span>
+      </div>
+    </header>
+
+    <!-- Colors Section -->
+    <section id="colors" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Colors</h2>
+        <p class="section-desc">Core color palette and semantic color tokens</p>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">Primary</h3>
+        <div class="color-row">
+          <div class="color-swatch" style="background: var(--color-primary-50)">
+            <span class="color-label">50</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-primary-100)">
+            <span class="color-label">100</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-primary-200)">
+            <span class="color-label">200</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-primary-300)">
+            <span class="color-label">300</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-primary-400)">
+            <span class="color-label">400</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-primary-500)">
+            <span class="color-label">500</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-primary-600)">
+            <span class="color-label">600</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-primary-700)">
+            <span class="color-label">700</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-primary-800)">
+            <span class="color-label">800</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-primary-900)">
+            <span class="color-label">900</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">Neutral</h3>
+        <div class="color-row">
+          <div class="color-swatch" style="background: var(--color-neutral-50)">
+            <span class="color-label">50</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-neutral-100)">
+            <span class="color-label">100</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-neutral-200)">
+            <span class="color-label">200</span>
+          </div>
+          <div class="color-swatch" style="background: var(--color-neutral-300)">
+            <span class="color-label">300</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-400)">
+            <span class="color-label">400</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-500)">
+            <span class="color-label">500</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-600)">
+            <span class="color-label">600</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-700)">
+            <span class="color-label">700</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-800)">
+            <span class="color-label">800</span>
+          </div>
+          <div class="color-swatch color-swatch--dark" style="background: var(--color-neutral-900)">
+            <span class="color-label">900</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3 class="subsection-title">Semantic</h3>
+        <div class="semantic-colors">
+          <div class="semantic-color-item">
+            <div class="semantic-swatch" style="background: var(--color-success-500)"></div>
+            <div class="semantic-info">
+              <span class="semantic-name">Success</span>
+              <span class="semantic-value">#22c55e</span>
+            </div>
+          </div>
+          <div class="semantic-color-item">
+            <div class="semantic-swatch" style="background: var(--color-warning-500)"></div>
+            <div class="semantic-info">
+              <span class="semantic-name">Warning</span>
+              <span class="semantic-value">#f59e0b</span>
+            </div>
+          </div>
+          <div class="semantic-color-item">
+            <div class="semantic-swatch" style="background: var(--color-error-500)"></div>
+            <div class="semantic-info">
+              <span class="semantic-name">Error</span>
+              <span class="semantic-value">#ef4444</span>
+            </div>
+          </div>
+          <div class="semantic-color-item">
+            <div class="semantic-swatch" style="background: var(--color-info-500)"></div>
+            <div class="semantic-info">
+              <span class="semantic-name">Info</span>
+              <span class="semantic-value">#3b82f6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Typography Section -->
+    <section id="typography" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Typography</h2>
+        <p class="section-desc">Type scale and text styles using Inter font family</p>
+      </div>
+      <div class="typography-table">
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">Display</span>
+            <span class="type-spec">56px / 700 / -0.02em</span>
+          </div>
+          <div class="type-sample type-display">The quick brown fox</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">H1</span>
+            <span class="type-spec">40px / 700 / -0.02em</span>
+          </div>
+          <div class="type-sample type-h1">The quick brown fox</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">H2</span>
+            <span class="type-spec">32px / 600 / -0.01em</span>
+          </div>
+          <div class="type-sample type-h2">The quick brown fox</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">H3</span>
+            <span class="type-spec">24px / 600 / -0.01em</span>
+          </div>
+          <div class="type-sample type-h3">The quick brown fox</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">Body LG</span>
+            <span class="type-spec">18px / 400 / 0em</span>
+          </div>
+          <div class="type-sample type-body-lg">The quick brown fox jumps over the lazy dog</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">Body MD</span>
+            <span class="type-spec">16px / 400 / 0em</span>
+          </div>
+          <div class="type-sample type-body-md">The quick brown fox jumps over the lazy dog</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">Body SM</span>
+            <span class="type-spec">14px / 400 / 0em</span>
+          </div>
+          <div class="type-sample type-body-sm">The quick brown fox jumps over the lazy dog</div>
+        </div>
+        <div class="type-row">
+          <div class="type-meta">
+            <span class="type-name">Caption</span>
+            <span class="type-spec">12px / 500 / 0.01em</span>
+          </div>
+          <div class="type-sample type-caption">The quick brown fox jumps over the lazy dog</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spacing Section -->
+    <section id="spacing" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Spacing</h2>
+        <p class="section-desc">8pt grid system for consistent layouts</p>
+      </div>
+      <div class="spacing-list">
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 4px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-1</span>
+          <span class="spacing-value">4px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 8px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-2</span>
+          <span class="spacing-value">8px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 12px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-3</span>
+          <span class="spacing-value">12px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 16px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-4</span>
+          <span class="spacing-value">16px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 24px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-6</span>
+          <span class="spacing-value">24px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 32px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-8</span>
+          <span class="spacing-value">32px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 40px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-10</span>
+          <span class="spacing-value">40px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 48px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-12</span>
+          <span class="spacing-value">48px</span>
+        </div>
+        <div class="spacing-item">
+          <div class="spacing-visual" style="width: 64px; background: var(--color-primary-400)"></div>
+          <span class="spacing-token">--space-16</span>
+          <span class="spacing-value">64px</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section id="buttons" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Buttons</h2>
+        <p class="section-desc">Interactive button components with multiple variants and sizes</p>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Variants</h3>
+        <div class="component-row">
+          <button class="btn btn-primary">Primary</button>
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-outline">Outline</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-danger">Danger</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Sizes</h3>
+        <div class="component-row align-center">
+          <button class="btn btn-primary btn-sm">Small</button>
+          <button class="btn btn-primary btn-md">Medium</button>
+          <button class="btn btn-primary btn-lg">Large</button>
+          <button class="btn btn-primary btn-xl">X-Large</button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">With Icons</h3>
+        <div class="component-row">
+          <button class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2V14M2 8H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Add Item
+          </button>
+          <button class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 3L3 13M3 3L13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Cancel
+          </button>
+          <button class="btn btn-outline">
+            Download
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2V10M8 10L5 7M8 10L11 7M3 13H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="btn btn-primary btn-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2V14M2 8H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">States</h3>
+        <div class="component-row">
+          <button class="btn btn-primary">Default</button>
+          <button class="btn btn-primary" disabled>Disabled</button>
+          <button class="btn btn-primary btn-loading">
+            <span class="spinner"></span>
+            Loading
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inputs Section -->
+    <section id="inputs" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Inputs</h2>
+        <p class="section-desc">Form control components for user data entry</p>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Text Input</h3>
+        <div class="inputs-grid">
+          <div class="form-field">
+            <label class="form-label">Default</label>
+            <input type="text" class="input" placeholder="Enter value..." />
+          </div>
+          <div class="form-field">
+            <label class="form-label">With value</label>
+            <input type="text" class="input" value="Hello world" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Disabled</label>
+            <input type="text" class="input" placeholder="Disabled input" disabled />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Error state</label>
+            <input type="text" class="input input-error" value="Invalid value" />
+            <span class="form-hint form-hint-error">This field contains an error</span>
+          </div>
+          <div class="form-field">
+            <label class="form-label">Success state</label>
+            <input type="text" class="input input-success" value="Valid value" />
+            <span class="form-hint form-hint-success">Looks good!</span>
+          </div>
+          <div class="form-field">
+            <label class="form-label">With hint</label>
+            <input type="text" class="input" placeholder="Enter your email" />
+            <span class="form-hint">We'll never share your email</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Input Sizes</h3>
+        <div class="inputs-grid">
+          <div class="form-field">
+            <label class="form-label">Small</label>
+            <input type="text" class="input input-sm" placeholder="Small input" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Medium (default)</label>
+            <input type="text" class="input" placeholder="Medium input" />
+          </div>
+          <div class="form-field">
+            <label class="form-label">Large</label>
+            <input type="text" class="input input-lg" placeholder="Large input" />
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Input with Icons</h3>
+        <div class="inputs-grid">
+          <div class="form-field">
+            <label class="form-label">Search</label>
+            <div class="input-wrapper input-icon-left">
+              <svg class="input-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 12L10.5 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <input type="text" class="input" placeholder="Search..." />
+            </div>
+          </div>
+          <div class="form-field">
+            <label class="form-label">Email</label>
+            <div class="input-wrapper input-icon-left">
+              <svg class="input-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x="2" y="4" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M2 5L8 9.5L14 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <input type="email" class="input" placeholder="you@example.com" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label class="form-label">Password</label>
+            <div class="input-wrapper input-icon-right">
+              <input type="password" class="input" placeholder="Enter password" />
+              <svg class="input-icon-right-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M2 8C3.5 4.5 12.5 4.5 14 8C12.5 11.5 3.5 11.5 2 8Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Select & Textarea</h3>
+        <div class="inputs-grid">
+          <div class="form-field">
+            <label class="form-label">Select</label>
+            <div class="select-wrapper">
+              <select class="input select">
+                <option value="">Choose an option...</option>
+                <option value="1">Option one</option>
+                <option value="2">Option two</option>
+                <option value="3">Option three</option>
+              </select>
+              <svg class="select-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="form-field" style="grid-column: span 2">
+            <label class="form-label">Textarea</label>
+            <textarea class="input textarea" placeholder="Enter a longer message..."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Checkbox & Radio</h3>
+        <div class="component-row">
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" class="checkbox" />
+              <span class="checkbox-custom"></span>
+              Unchecked
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" class="checkbox" checked />
+              <span class="checkbox-custom"></span>
+              Checked
+            </label>
+            <label class="checkbox-label checkbox-label--disabled">
+              <input type="checkbox" class="checkbox" disabled />
+              <span class="checkbox-custom"></span>
+              Disabled
+            </label>
+          </div>
+          <div class="checkbox-group">
+            <label class="checkbox-label">
+              <input type="radio" name="radio-demo" class="radio" />
+              <span class="radio-custom"></span>
+              Option A
+            </label>
+            <label class="checkbox-label">
+              <input type="radio" name="radio-demo" class="radio" checked />
+              <span class="radio-custom"></span>
+              Option B
+            </label>
+            <label class="checkbox-label checkbox-label--disabled">
+              <input type="radio" name="radio-demo" class="radio" disabled />
+              <span class="radio-custom"></span>
+              Disabled
+            </label>
+          </div>
+          <div class="toggle-group">
+            <label class="toggle-label">
+              <input type="checkbox" class="toggle" />
+              <span class="toggle-track">
+                <span class="toggle-thumb"></span>
+              </span>
+              Toggle off
+            </label>
+            <label class="toggle-label">
+              <input type="checkbox" class="toggle" checked />
+              <span class="toggle-track">
+                <span class="toggle-thumb"></span>
+              </span>
+              Toggle on
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges Section -->
+    <section id="badges" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Badges</h2>
+        <p class="section-desc">Status indicators and labels</p>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Variants</h3>
+        <div class="component-row">
+          <span class="badge badge-default">Default</span>
+          <span class="badge badge-primary">Primary</span>
+          <span class="badge badge-success">Success</span>
+          <span class="badge badge-warning">Warning</span>
+          <span class="badge badge-error">Error</span>
+          <span class="badge badge-info">Info</span>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Outline Variants</h3>
+        <div class="component-row">
+          <span class="badge badge-outline-default">Default</span>
+          <span class="badge badge-outline-primary">Primary</span>
+          <span class="badge badge-outline-success">Success</span>
+          <span class="badge badge-outline-warning">Warning</span>
+          <span class="badge badge-outline-error">Error</span>
+          <span class="badge badge-outline-info">Info</span>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">With Dot Indicator</h3>
+        <div class="component-row">
+          <span class="badge badge-success badge-dot">Active</span>
+          <span class="badge badge-warning badge-dot">Pending</span>
+          <span class="badge badge-error badge-dot">Offline</span>
+          <span class="badge badge-default badge-dot">Idle</span>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Sizes</h3>
+        <div class="component-row align-center">
+          <span class="badge badge-primary badge-sm">Small</span>
+          <span class="badge badge-primary">Medium</span>
+          <span class="badge badge-primary badge-lg">Large</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section id="cards" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Cards</h2>
+        <p class="section-desc">Container components for grouping related content</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Basic Card -->
+        <div class="card">
+          <div class="card-header">
+            <h4 class="card-title">Basic Card</h4>
+            <p class="card-subtitle">A simple card with header and content</p>
+          </div>
+          <div class="card-body">
+            <p class="text-body-sm text-secondary">This is the card body content. Cards are flexible containers that can hold various types of content.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-ghost btn-sm">Cancel</button>
+            <button class="btn btn-primary btn-sm">Confirm</button>
+          </div>
+        </div>
+
+        <!-- Stat Card -->
+        <div class="card card-stat">
+          <div class="stat-icon stat-icon-blue">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M10 2L18 10L10 18L2 10L10 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="stat-content">
+            <span class="stat-label">Total Revenue</span>
+            <span class="stat-value">$48,291</span>
+            <span class="stat-change stat-change-up">+12.5% from last month</span>
+          </div>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="card card-profile">
+          <div class="avatar avatar-lg">JD</div>
+          <div class="card-profile-info">
+            <h4 class="card-title">Jane Doe</h4>
+            <p class="card-subtitle">Product Designer</p>
+          </div>
+          <div class="card-profile-meta">
+            <span class="badge badge-success">Available</span>
+          </div>
+          <div class="card-body">
+            <p class="text-body-sm text-secondary">Passionate about creating intuitive and beautiful user experiences.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-outline btn-sm" style="flex: 1">Message</button>
+            <button class="btn btn-primary btn-sm" style="flex: 1">Follow</button>
+          </div>
+        </div>
+
+        <!-- Feature Card -->
+        <div class="card card-feature">
+          <div class="card-feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L14.09 8.26L21 9L15.55 14.14L17.18 21L12 17.77L6.82 21L8.45 14.14L3 9L9.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h4 class="card-title">Premium Feature</h4>
+          <p class="text-body-sm text-secondary">Unlock advanced capabilities with our premium plan for teams and enterprises.</p>
+          <button class="btn btn-primary btn-sm" style="margin-top: var(--space-4)">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alerts Section -->
+    <section id="alerts" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Alerts</h2>
+        <p class="section-desc">Contextual feedback messages for user actions</p>
+      </div>
+
+      <div class="alerts-stack">
+        <div class="alert alert-info">
+          <svg class="alert-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M9 8V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="9" cy="5.5" r="0.75" fill="currentColor"/>
+          </svg>
+          <div class="alert-content">
+            <strong>Information</strong>
+            <p>Your account will be renewed on March 15, 2026. Please ensure your payment method is up to date.</p>
+          </div>
+          <button class="alert-close">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13 1L1 13M1 1L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="alert alert-success">
+          <svg class="alert-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5.5 9L7.5 11L12.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="alert-content">
+            <strong>Success!</strong>
+            <p>Your changes have been saved successfully.</p>
+          </div>
+          <button class="alert-close">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13 1L1 13M1 1L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="alert alert-warning">
+          <svg class="alert-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <path d="M9 2L16.5 15H1.5L9 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M9 8V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="9" cy="13" r="0.75" fill="currentColor"/>
+          </svg>
+          <div class="alert-content">
+            <strong>Warning</strong>
+            <p>You are approaching your storage limit. Consider upgrading your plan.</p>
+          </div>
+          <button class="alert-close">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13 1L1 13M1 1L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="alert alert-error">
+          <svg class="alert-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M11.5 6.5L6.5 11.5M6.5 6.5L11.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <div class="alert-content">
+            <strong>Error</strong>
+            <p>Failed to process your request. Please check your network connection and try again.</p>
+          </div>
+          <button class="alert-close">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M13 1L1 13M1 1L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avatars Section -->
+    <section id="avatars" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Avatars</h2>
+        <p class="section-desc">User identity representation components</p>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Sizes</h3>
+        <div class="component-row align-center">
+          <div class="avatar avatar-xs">JD</div>
+          <div class="avatar avatar-sm">JD</div>
+          <div class="avatar avatar-md">JD</div>
+          <div class="avatar avatar-lg">JD</div>
+          <div class="avatar avatar-xl">JD</div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Colors</h3>
+        <div class="component-row align-center">
+          <div class="avatar avatar-md avatar-blue">AB</div>
+          <div class="avatar avatar-md avatar-green">CD</div>
+          <div class="avatar avatar-md avatar-purple">EF</div>
+          <div class="avatar avatar-md avatar-orange">GH</div>
+          <div class="avatar avatar-md avatar-red">IJ</div>
+          <div class="avatar avatar-md avatar-pink">KL</div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">Avatar Group</h3>
+        <div class="component-row">
+          <div class="avatar-group">
+            <div class="avatar avatar-sm avatar-blue">AB</div>
+            <div class="avatar avatar-sm avatar-green">CD</div>
+            <div class="avatar avatar-sm avatar-purple">EF</div>
+            <div class="avatar avatar-sm avatar-orange">GH</div>
+            <div class="avatar avatar-sm avatar-count">+5</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="component-group">
+        <h3 class="component-group-title">With Status</h3>
+        <div class="component-row align-center">
+          <div class="avatar-wrapper">
+            <div class="avatar avatar-md avatar-blue">AB</div>
+            <span class="avatar-status status-online"></span>
+          </div>
+          <div class="avatar-wrapper">
+            <div class="avatar avatar-md avatar-green">CD</div>
+            <span class="avatar-status status-offline"></span>
+          </div>
+          <div class="avatar-wrapper">
+            <div class="avatar avatar-md avatar-purple">EF</div>
+            <span class="avatar-status status-busy"></span>
+          </div>
+          <div class="avatar-wrapper">
+            <div class="avatar avatar-md avatar-orange">GH</div>
+            <span class="avatar-status status-away"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Smooth scroll for sidebar nav
+    document.querySelectorAll('.sidebar-nav-item').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        document.querySelectorAll('.sidebar-nav-item').forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+
+    // Alert close buttons
+    document.querySelectorAll('.alert-close').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.alert').style.opacity = '0';
+        setTimeout(() => btn.closest('.alert').remove(), 200);
+      });
+    });
+
+    // Highlight active section on scroll
+    const sections = document.querySelectorAll('.section');
+    const navItems = document.querySelectorAll('.sidebar-nav-item');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navItems.forEach(item => {
+            item.classList.toggle('active', item.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    sections.forEach(s => observer.observe(s));
+  </script>
+</body>
+</html>
